@@ -10,7 +10,7 @@
 [Наглядное сравнение](https://github.com/w10dd/op/blob/master/Windows%202004%20apps.png)
 [Wiki](https://en.wikipedia.org/wiki/Windows_10_editions#Comparison_chart)
 
-Ставить LTSC/LTSB не рекомендуется! Потребляет столько же ресурсов, не имеет многих полезных функций, (Microsoft Store, WSL), тухлая как говно мамонта. 
+Ставить LTSC/LTSB не рекомендуется! Потребляет столько же ресурсов, не имеет многих полезных функций, (Microsoft Store, WSL), тухлая как говно мамонта, баги фиксятся годами. 
 [Подробнее здесь](http://www.outsidethebox.ms/19882/)
 
 ### Q: Скачал Enterprise (LTSC) с сайта майков, теперь не могу активировать, что делать?
