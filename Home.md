@@ -4,6 +4,8 @@
 
 http://forum.ru-board.com/topic.cgi?forum=35&topic=81615
 
+https://youtu.be/R2XvbdHySzo
+
 http://images.vfl.ru/ii/1605898346/1500f218/32381237.jpg
 
 <details>
