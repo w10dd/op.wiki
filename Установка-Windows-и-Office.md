@@ -3,6 +3,10 @@
 
 ![](https://github.com/w10dd/op/raw/master/Guide/windows1.png)
 
+Файлы скачиваются напрямую с серверов Microsoft, Edgesuite.net это служба CDN от Akamai Technologies
+
+![](https://github.com/w10dd/op/raw/master/Guide/proof.png)
+
 Или можно взять тот же самый файл с nnm-club, где лежит более новая версия (хеши сходятся)
 
 Скачиваем и запускаем Rufus, выставляем в зависимости от своего компа UEFI или BIOS
@@ -58,6 +62,8 @@ https://tb.rg-adguard.net/public.php
 Office 2019 Home Student включает в себя Outlook, Word, Excel, PowerPoint.
 
 Office 2019 Professional Plus добавляет OneNote, Publisher и Access.
+
+Office 365 это как предыдущее, но тухлая версия 2016
 
 ![](https://github.com/w10dd/op/raw/master/Guide/office2.png)
 
