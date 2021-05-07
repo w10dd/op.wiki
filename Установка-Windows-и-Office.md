@@ -47,7 +47,7 @@
 
 ![](https://github.com/w10dd/op/raw/master/Guide/windows12.png)
 
-Оставляем по умолчанию, разницы нет. 
+Оставляем по умолчанию, чтобы не было проблем
 
 ![](https://github.com/w10dd/op/raw/master/Guide/windows13.png)
 
